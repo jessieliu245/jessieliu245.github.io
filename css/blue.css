@@ -133,3 +133,12 @@ margin-left: auto;
 margin-right: auto;
 opacity: 0.5;
 }
+
+/* "Publications" and "Working Papers" headings on the Research page,
+   aligned with the paper list below them. */
+.pub-group-title {
+  max-width: 960px;
+  margin: 1.5rem auto 0.75rem auto;
+  padding-left: 15px;
+  font-size: 1.1rem;
+}
